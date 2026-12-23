@@ -1,12 +1,12 @@
 # Chrome Tunnel Wiki
 
-Welcome! Start with the [[Overview|project overview and page directory]].
+Welcome! Start with the [[Overview|Overview]].
 
 ## Quick links
 
 - [[Code-Guide|Code guide]]
 - [[Development-guide|Development guide]]
-- [[Forking-&-contributing|Forking and contributing]]
+- [[Forking-&-contributing|Forking & contributing]]
 - [[Security-Policy|Security policy]]
 
 For installation and end-user configuration, see the
