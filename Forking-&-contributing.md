@@ -38,4 +38,5 @@ submit a pull request for review.
   follow the private reporting steps in [[Security-Policy]].
 
 See the [repository contribution guide](https://github.com/Amirmahmoud-Rashidi/Chrome-Tunnel/blob/main/CONTRIBUTING.md)
-for the contribution workflow and [[Development]] for test commands.
+for the contribution workflow and [[Development-guide|Development guide]] for
+test commands.

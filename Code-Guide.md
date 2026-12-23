@@ -95,4 +95,4 @@ Useful starting points:
 - `tests/regressions/bugs.test.cjs`: regression cases.
 
 After a focused test passes, run `npm test` and `npm run test:syntax`. The
-development setup and troubleshooting notes are in [[Development]].
+development setup and troubleshooting notes are in [[Development-guide|Development guide]].

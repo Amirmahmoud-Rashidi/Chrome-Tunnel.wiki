@@ -1,10 +1,11 @@
 ## Chrome Tunnel
 
-- [[Home|Overview]]
+- [[Home|Home]]
+- [[Overview|Overview]]
 - [[Architecture|Architecture]]
 - [[Code-Guide|Code guide]]
-- [[Development|Development]]
-- [[Forking-and-Contributing|Forking & contributing]]
+- [[Development-guide|Development guide]]
+- [[Forking-&-contributing|Forking & contributing]]
 - [[Security-Policy|Security policy]]
 
 ## Repository
