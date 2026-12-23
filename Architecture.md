@@ -43,7 +43,7 @@ connection. Large messages are split and reassembled by matching helpers in
 - **PAC/WPAD:** `protocols/pac/` generates a local proxy-configuration script.
   Its `DIRECT` fallback means routing is not fail-closed.
 
-See [[Code-Guide|the code guide]] for the role of individual modules and how to
+See [[Code-Guide|Code-guide]] for the role of individual modules and how to
 choose where a change belongs.
 
 ## Trust and privacy boundaries
