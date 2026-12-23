@@ -18,7 +18,7 @@ locally with a generated CA; PAC mode can fall back to `DIRECT`.
   tests, and a suggested development workflow.
 - [[Architecture|Architecture]]: how the extension, native host, and protocol
   handlers fit together.
-- [[Forking-&-contributing|Forking and contributing]]: keeping a personal
+- [[Forking-&-contributing|Forking & contributing]]: keeping a personal
   fork, proposing changes, and project-specific privacy precautions.
 - [[Security-Policy|Security policy]]: how to report a vulnerability privately.
 
